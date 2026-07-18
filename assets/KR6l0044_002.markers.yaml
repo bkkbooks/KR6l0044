@@ -17,6 +17,7 @@ markers:
   - {type: indent, offset: 9, content: 　, id: ''}
   - {type: indent, offset: 9, content: 　, id: ''}
   - {type: punctuation, offset: 9, content: (, id: ''}
+  - {type: voice, offset: 9, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 15, content: ), id: ''}
   - {type: line-break, offset: 15, content: '', id: T_0494a08}
   - {type: indent, offset: 23, content: 　, id: ''}
@@ -3845,4 +3846,4 @@ markers:
   - {type: 'tls:seg', offset: 8923, content: '', id: KR6l0044_T_002-0494a07.s1309}
   - {type: substitution, offset: 8926, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   back: []
-hash: sha256:ea012cbea86612224f8df13d6f8dda1e5678b3285c75f35cadf1dbd5d0b87a47
+hash: sha256:a79ab86fc5283e2c7be4c456d79fc71a9560da1a3a7659d2d1320eda5432d841

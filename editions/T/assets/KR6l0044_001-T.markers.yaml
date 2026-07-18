@@ -14,6 +14,7 @@ markers:
   - {type: indent, offset: 9, content: 　, id: ''}
   - {type: indent, offset: 9, content: 　, id: ''}
   - {type: punctuation, offset: 9, content: (, id: ''}
+  - {type: voice, offset: 9, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 15, content: ), id: ''}
   - {type: line-break, offset: 15, content: '', id: T_0477a06}
   - {type: indent, offset: 15, content: 　, id: ''}
@@ -8727,4 +8728,4 @@ markers:
   - {type: punctuation, offset: 22371, content: ･, id: ''}
   - {type: punctuation, offset: 22372, content: ･, id: ''}
   back: []
-hash: sha256:fd681272832f86f1344395dfd97dcf30ce7b42ba9752acc95e57227eea2663bb
+hash: sha256:1d2c010dcda3ea604b48df08011cf6c7b44994e0b7bb4d0e4287cf84781452a3
